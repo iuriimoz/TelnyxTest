@@ -1,0 +1,26 @@
+# Xcode
+xcuserdata/
+*.xccheckout
+*.xcscmblueprint
+
+# Derived data
+DerivedData/
+
+# SwiftPM
+.build/
+
+# CocoaPods
+Pods/
+Podfile.lock
+
+# Carthage
+Carthage/Build/
+
+# fastlane
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots
+fastlane/test_output
+
+# Archives
+*.xcarchive
